@@ -1,26 +1,85 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset=""UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <title>Clase de JavaScript - LIFE</title>
-    <link rel="stylesheet" href="css/variables2.css">
+    <meta charset="UTF-8">
+    <!-- Permite que la pagina se adapte al tamaño de celulares y computadoras -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nintendo | Inicio</title>
+    <!-- Conectamos el archivo de estilos CSS -->
+    <link rel="stylesheet" href="css/index.css">
 </head>
 <body>
+    <!-- Encabezado principal: logo y menu de navegacion -->
+    <header class="encabezado">
+        <a class="logo" href="index.html">NINTENDO</a>
 
-    <div class="contenedor">
-        <h1>Calculadora de Promedios</h1>
-        <p>Ingresa las notas del alumno</p>
+        <!-- Boton que aparece en pantallas pequeñas -->
+        <button class="boton-menu" id="botonMenu" aria-label="Abrir menu">☰</button>
 
-        <input type="number" id="nota1" placeholder="nota1(0-10)">
-        <input type="number" id="nota2" placeholder="nota2(0-10)">
-        <input type="number" id="nota3" placeholder="nota3(0-10)">
+        <!-- Enlaces que llevan a las tres paginas -->
+        <nav class="navegacion" id="navegacion">
+            <a class="activo" href="index.html">Inicio</a>
+            <a href="consolas.html">Consolas</a>
+            <div class="grupo-submenu">
+                <a href="historia.html">Historia</a>
+                <!-- Submenu con enlaces a secciones de la pagina Historia -->
+                <div class="submenu">
+                    <a href="historia.html#origen">Los inicios</a>
+                    <a href="historia.html#actualidad">Actualidad</a>
+                </div>
+            </div>
+        </nav>
+    </header>
 
-        <button onclick="calcularPromedio()">Calcular Pormedio</button>
+    <!-- Contenido principal de la pagina de inicio -->
+    <main>
+        <section class="portada">
+            <div class="portada-contenido">
+                <p class="etiqueta">UN MUNDO DE DIVERSION</p>
+                <h1>Bienvenido al mundo Nintendo</h1>
+                <p>Conoce algunas de las consolas que han acompañado a generaciones de jugadores.</p>
+                <a class="boton" href="consolas.html">Conocer las consolas</a>
+            </div>
+        </section>
 
-        <div id="resultado"></div>
-    </div>
+        <!-- Seccion con una presentacion breve -->
+        <section class="seccion contenedor">
+            <h2>¿Que encontraras aqui?</h2>
+            <p class="texto-centro">Un pequeño recorrido por las consolas, sus características y la historia de Nintendo.</p>
 
-    <script src="JS/variable2.js"></script>
+            <!-- Grid: organiza las tarjetas en columnas que se adaptan a la pantalla -->
+            <div class="rejilla">
+                <article class="tarjeta">
+                    <div class="imagen-icono">🎮</div>
+                    <h3>Consolas</h3>
+                    <p>Descubre sistemas clasicos y modernos de Nintendo.</p>
+                    <a class="enlace" href="consolas.html">Ver consolas →</a>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="imagen-icono">🕹️</div>
+                    <h3>Historia</h3>
+                    <p>Conoce como comenzo la empresa y algunos momentos importantes.</p>
+                    <a class="enlace" href="historia.html">Leer historia →</a>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="imagen-icono">⭐</div>
+                    <h3>Diversion</h3>
+                    <p>Un espacio dedicado a los videojuegos y sus jugadores.</p>
+                    <a class="enlace" href="consolas.html">Explorar →</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página con derechos y crédito del trabajo -->
+    <footer class="pie">
+        <p>© 2026 Proyecto educativo sobre Nintendo.</p>
+        <p>Instituto LIFE</p>
+    </footer>
+
+    <!-- Conectamos el archivo JavaScript al final para controlar el menu -->
+    <script src="js/index.js"></script>
 </body>
 </html>

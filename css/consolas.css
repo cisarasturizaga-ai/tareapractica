@@ -1,0 +1,204 @@
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #242424;
+}
+
+/* Encabezado */
+.encabezado {
+    background-color: #e60012;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.navegacion {
+    display: flex;
+    gap: 25px;
+}
+
+.navegacion a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Submenu */
+.grupo-submenu {
+    position: relative;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    background-color: #b9000e;
+    padding: 10px;
+}
+
+.submenu a {
+    display: block;
+    padding: 5px;
+}
+
+.grupo-submenu:hover .submenu {
+    display: block;
+}
+
+/* Boton de menu */
+.boton-menu {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+}
+
+/* Titulo de la pagina */
+.titulo-pagina {
+    background-color: #252525;
+    color: white;
+    text-align: center;
+    padding: 65px 15px;
+}
+
+.titulo-pagina h1 {
+    font-size: 40px;
+    margin: 10px;
+}
+
+.etiqueta {
+    color: #ffb5ba;
+    font-weight: bold;
+}
+
+/* Contenedor */
+.contenedor {
+    width: 84%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.seccion {
+    padding: 55px 0;
+}
+
+/* Organizacion de las consolas con Grid */
+.rejilla {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* Tarjetas de consolas */
+.tarjeta {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #cccccc;
+}
+
+.tarjeta h2 {
+    margin: 10px 0;
+}
+
+.tarjeta p {
+    margin-bottom: 10px;
+}
+
+.imagen-icono {
+    font-size: 45px;
+}
+
+.dato {
+    color: #e60012;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Efecto al pasar el mouse */
+.tarjeta:hover {
+    transform: translateY(-4px);
+    transition: 0.2s;
+}
+
+/* Botones */
+.boton {
+    display: inline-block;
+    background-color: #e60012;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+.centrado {
+    text-align: center;
+    padding-bottom: 45px;
+}
+
+/* Pie de pagina */
+.pie {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Adaptacion para celulares */
+@media (max-width: 768px) {
+
+    .boton-menu {
+        display: block;
+    }
+
+    .encabezado {
+        flex-wrap: wrap;
+    }
+
+    .navegacion {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .navegacion.mostrar {
+        display: flex;
+    }
+
+    .rejilla {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .submenu {
+        display: block;
+        position: static;
+    }
+}
+
+/* Celulares pequeños */
+@media (max-width: 500px) {
+
+    .rejilla {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo-pagina h1 {
+        font-size: 28px;
+    }
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Configuracion para que la pagina sea adaptable a diferentes pantallas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nintendo | Historia</title>
+    <!-- Conexion con la hoja de estilos -->
+    <link rel="stylesheet" href="css/historia.css">
+</head>
+<body>
+    <!-- Encabezado y navegacion: se repiten para mantener el mismo diseño -->
+    <header class="encabezado">
+        <a class="logo" href="index.html">NINTENDO</a>
+        <button class="boton-menu" id="botonMenu" aria-label="Abrir menu">☰</button>
+        <nav class="navegacion" id="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="consolas.html">Consolas</a>
+            <div class="grupo-submenu">
+                <a class="activo" href="historia.html">Historia</a>
+                <!-- Submenu que lleva a partes de esta misma pagina -->
+                <div class="submenu">
+                    <a href="#origen">Los inicios</a>
+                    <a href="#actualidad">Actualidad</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Presentacion de la pagina -->
+        <section class="titulo-pagina">
+            <p class="etiqueta">UN POCO DE SU HISTORIA</p>
+            <h1>La historia de Nintendo</h1>
+            <p>De sus primeros productos a las consolas de videojuegos.</p>
+        </section>
+
+        <section class="seccion contenedor historia">
+            <!-- El id permite llegar a esta seccion desde el submenu -->
+            <article id="origen" class="bloque-historia">
+                <div class="imagen-icono">🏯</div>
+                <div>
+                    <h2>Los inicios</h2>
+                    <p>Nintendo fue fundada en 1889 en Kioto, Japon. Al principio fabricaba cartas hanafuda, mucho antes de convertirse en una empresa conocida por sus videojuegos.</p>
+                </div>
+            </article>
+
+            <article class="bloque-historia">
+                <div class="imagen-icono">🕹️</div>
+                <div>
+                    <h2>La llegada a los videojuegos</h2>
+                    <p>Con el paso del tiempo, Nintendo comenzo a desarrollar juguetes, juegos electronicos y consolas. Así fue construyendo su lugar en la industria del entretenimiento.</p>
+                </div>
+            </article>
+
+            <!-- Segundo destino del submenu -->
+            <article id="actualidad" class="bloque-historia">
+                <div class="imagen-icono">🎮</div>
+                <div>
+                    <h2>Nintendo en la actualidad</h2>
+                    <p>Nintendo continua creando videojuegos y consolas. La familia Nintendo Switch es uno de sus sistemas más conocidos de los últimos años.</p>
+                </div>
+            </article>
+        </section>
+
+        <div class="centrado">
+            <a class="boton" href="consolas.html">Ver las consolas</a>
+        </div>
+    </main>
+
+    <!-- Pie de pagina con creditos -->
+    <footer class="pie">
+        <p>© 2026 Proyecto educativo sobre Nintendo.</p>
+        <p>Instituto LIFE</p>
+    </footer>
+
+    <!-- Conectamos el JavaScript para que funcione el menu en celular -->
+    <script src="js/historia.js"></script>
+</body>
+</html>

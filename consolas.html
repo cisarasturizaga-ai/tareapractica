@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Hace que el diseño se ajuste a celulares, tabletas y computadoras -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nintendo | Consolas</title>
+    <!-- Archivo externo que contiene los estilos de todas las paginas -->
+    <link rel="stylesheet" href="css/consolas.css">
+</head>
+<body>
+    <!-- Encabezado igual al de la página principal -->
+    <header class="encabezado">
+        <a class="logo" href="index.html">NINTENDO</a>
+        <button class="boton-menu" id="botonMenu" aria-label="Abrir menú">☰</button>
+        <nav class="navegacion" id="navegacion">
+            <a href="index.html">Inicio</a>
+            <a class="activo" href="consolas.html">Consolas</a>
+            <div class="grupo-submenu">
+                <a href="historia.html">Historia</a>
+                <!-- Opciones del submenu -->
+                <div class="submenu">
+                    <a href="historia.html#origen">Los inicios</a>
+                    <a href="historia.html#actualidad">Actualidad</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Titulo de la pagina secundaria -->
+        <section class="titulo-pagina">
+            <p class="etiqueta">VIDEOJUEGOS Y TECNOLOGIA</p>
+            <h1>Consolas de Nintendo</h1>
+            <p>Algunos sistemas importantes de la historia de Nintendo.</p>
+        </section>
+
+        <!-- Seccion de tarjetas con informacion de las consolas -->
+        <section class="seccion contenedor">
+            <div class="rejilla">
+                <article class="tarjeta consola">
+                    <div class="imagen-icono">🕹️</div>
+                    <h2>NES</h2>
+                    <p class="dato">Lanzamiento: 1983 en Japon</p>
+                    <p>La Nintendo Entertainment System ayudo a popularizar los videojuegos en los hogares.</p>
+                </article>
+
+                <article class="tarjeta consola">
+                    <div class="imagen-icono">🎮</div>
+                    <h2>Super Nintendo</h2>
+                    <p class="dato">Lanzamiento: 1990 en Japon</p>
+                    <p>Fue conocida por sus juegos en 16 bits y por titulos muy recordados.</p>
+                </article>
+
+                <article class="tarjeta consola">
+                    <div class="imagen-icono">📀</div>
+                    <h2>Nintendo 64</h2>
+                    <p class="dato">Lanzamiento: 1996 en Japon</p>
+                    <p>Una consola que llevo varias sagas conocidas al mundo de los graficos 3D.</p>
+                </article>
+
+                <article class="tarjeta consola">
+                    <div class="imagen-icono">🎒</div>
+                    <h2>Nintendo DS</h2>
+                    <p class="dato">Lanzamiento: 2004</p>
+                    <p>Su diseño de doble pantalla permitio nuevas formas de jugar.</p>
+                </article>
+
+                <article class="tarjeta consola">
+                    <div class="imagen-icono">📺</div>
+                    <h2>Wii</h2>
+                    <p class="dato">Lanzamiento: 2006</p>
+                    <p>Se destaco por sus controles con deteccion de movimiento.</p>
+                </article>
+
+                <article class="tarjeta consola">
+                    <div class="imagen-icono">🔴</div>
+                    <h2>Nintendo Switch</h2>
+                    <p class="dato">Lanzamiento: 2017</p>
+                    <p>Permite jugar en el televisor o como consola portatil.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Enlace para volver a la página principal -->
+        <div class="centrado">
+            <a class="boton" href="index.html">Volver al inicio</a>
+        </div>
+    </main>
+
+    <!-- Pie de pagina -->
+    <footer class="pie">
+        <p>© 2026 Proyecto educativo sobre Nintendo.</p>
+        <p>Instituto LIFE</p>
+    </footer>
+
+    <!-- Archivo JavaScript compartido por las tres páginas -->
+    <script src="js/consolas.js"></script>
+</body>
+</html>

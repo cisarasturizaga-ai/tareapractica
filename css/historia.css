@@ -1,0 +1,188 @@
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #242424;
+}
+
+/* Encabezado */
+.encabezado {
+    background-color: #e60012;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.navegacion {
+    display: flex;
+    gap: 25px;
+}
+
+.navegacion a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Submenu */
+.grupo-submenu {
+    position: relative;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    background-color: #b9000e;
+    padding: 10px;
+}
+
+.submenu a {
+    display: block;
+    padding: 5px;
+}
+
+.grupo-submenu:hover .submenu {
+    display: block;
+}
+
+/* Boton hamburguesa */
+.boton-menu {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+}
+
+/* Titulo */
+.titulo-pagina {
+    background-color: #252525;
+    color: white;
+    text-align: center;
+    padding: 65px 15px;
+}
+
+.titulo-pagina h1 {
+    font-size: 40px;
+    margin: 10px;
+}
+
+.etiqueta {
+    color: #ffb5ba;
+    font-weight: bold;
+}
+
+/* Contenedor */
+.contenedor {
+    width: 84%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.seccion {
+    padding: 55px 0;
+}
+
+/* Organizacion de la historia */
+.historia {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Bloques de informacion */
+.bloque-historia {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.bloque-historia h2 {
+    margin-bottom: 10px;
+}
+
+.imagen-icono {
+    font-size: 50px;
+    min-width: 70px;
+}
+
+/* Boton */
+.boton {
+    display: inline-block;
+    background-color: #e60012;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+.centrado {
+    text-align: center;
+    padding-bottom: 45px;
+}
+
+/* Pie de pagina */
+.pie {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Adaptacion para celulares */
+@media (max-width: 768px) {
+
+    .boton-menu {
+        display: block;
+    }
+
+    .encabezado {
+        flex-wrap: wrap;
+    }
+
+    .navegacion {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .navegacion.mostrar {
+        display: flex;
+    }
+
+    .submenu {
+        display: block;
+        position: static;
+    }
+}
+
+/* Ajustes para celulares pequeños */
+@media (max-width: 500px) {
+
+    .bloque-historia {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .titulo-pagina h1 {
+        font-size: 28px;
+    }
+}
